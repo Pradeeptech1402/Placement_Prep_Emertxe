@@ -1,3 +1,28 @@
+// #include<stdio.h>
+// int main(){
+    // int N;
+    // int count=0;
+    // printf("Enter N: ");
+    // scanf("%d",&N);
+    // int arr[N];
+    // printf("Enter elements: ");
+    // for(int i=0;i<N;i++){
+        // scanf("%d",&arr[i]);
+    // }
+    // printf("Unique elements: ");
+    // for(int i=0;i<N;i++){
+        // int exist=0;
+        // for(int j=0;j<i;j++){
+            // if(arr[i]==arr[j]){
+                // exist=1;
+            // }
+        // }
+        
+    // }    
+// }
+
+
+
 #include<stdio.h>
 #include<stdlib.h>
 int main(){
@@ -16,9 +41,9 @@ int main(){
         printf("%d",count);
         return 0;
     }
-    for(int i=0;i<N-1;i++){
-        for(int j=i+1;j<N;j++){
-            if(arr[i]==arr[j]){
+    for(int i=0;i<N;i++){
+        for(int j=i;j<N;j++){
+            if(i!=j && arr[i]==arr[j]){
                 int flag=1;
                 for(int k=0;k<count;k++){
                     if(arr[i]==arr_cout[k]){
