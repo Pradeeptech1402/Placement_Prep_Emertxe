@@ -10,16 +10,15 @@ int main(){
     printf("Enter value to insert: ");
     scanf("%d",&value);
     printf("Array after insertion: ");
-    for(int i=N;i>=0;i--){
-        if(i==0){
+    for(int i=N;i>0;i--){
+        if(arr[i-1]<=value){
             arr[i]=value;
             break;
-        }
-        if(arr[i-1]>value){
+        }else if(arr[i-1]>value){
             arr[i]=arr[i-1];
-            continue;
-        }else{
-            arr[i]=value;
+        }
+        if(i==1){
+            arr[i-1]=value;
             break;
         }
     }
