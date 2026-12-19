@@ -26,6 +26,6 @@ B after conversion: 29
 ### Test Case 2
 ```text
 Enter A and B: 10 7
-Bits to Flip: 4
+Bits to Flip: 3
 B after conversion: 10
 ```
