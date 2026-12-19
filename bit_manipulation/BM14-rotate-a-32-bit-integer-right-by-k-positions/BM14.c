@@ -9,6 +9,7 @@ int main(){
             n=n|(1<<31);
         }else{
             n=n>>1;
+            n=n&(~(1<<31));
         }
     }
     printf("Result: %u",n);
